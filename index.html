@@ -1,16 +1,143 @@
 <html>
 
 <head>
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
 <meta charset="UTF-8" />
 <title>Mon site web</title>
 </head>
 
 <body>
-<p>Page initiale du PPE.</p>
 
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc porta, nibh in molestie tristique, metus lorem gravida ante, ac vestibulum sapien diam quis justo. Donec pharetra hendrerit tortor id ornare. Ut faucibus fringilla dui, eu consectetur enim sollicitudin ut. Curabitur pulvinar efficitur nisl vitae mollis. Quisque et fermentum massa. Phasellus rhoncus libero vel placerat bibendum. Morbi ac scelerisque justo, non sagittis purus. Maecenas fringilla est nec commodo tincidunt. Ut consequat felis a libero consequat, sit amet dapibus felis facilisis. Nunc convallis enim at maximus varius. In lacinia sagittis justo, eget sollicitudin quam hendrerit ac. Nulla ut augue at ipsum malesuada blandit sit amet id neque.</p>
+    <!-- Navigation -->
+    <nav class="navbar is-white">
+        <div class="navbar-menu is-active">
+            <div class="navbar-end">
+                <a class="navbar-item" href="#about">À propos</a>
+                <a class="navbar-item" href="#interests">Mes intérêts</a>
+                <a class="navbar-item" href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
 
-<p>Etiam ultrices id neque et viverra. Integer pulvinar sapien in pharetra blandit. Sed leo massa, tristique a suscipit tincidunt, dignissim vitae sapien. Vestibulum gravida, ligula sit amet pharetra blandit, mauris tellus dignissim erat, lacinia interdum felis lorem ut ligula. Duis mattis mauris rutrum, aliquam sem quis, finibus justo. Nam pellentesque aliquet velit eget viverra. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Fusce nunc tortor, gravida non dolor id, sodales fermentum nisl. Aliquam pretium malesuada justo, vel rutrum orci.</p>
+    <!-- Hero -->
+    <section class="hero hero-custom is-medium">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <p class="subtitle">Bienvenue sur mon site !</p>
+
+                <h1 class="title is-1 mb-3">
+                    Bonjour, je suis Minji.
+                </h1>
+
+                <p class="subtitle is-5">
+                    Étudiante en linguistique et en TAL
+                </p>
+
+                <a href="#about" class="button is-success is-rounded">
+                    Découvrir mon univers
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="container">
+            <h3 class="title section-title has-text-centered">
+                À propos de moi
+            </h3>
+
+            <div class="columns is-centered">
+                <div class="column is-8">
+                    <div class="box has-text-centered">
+                        <p>
+                            Bonjour ! Je m'intéresse aux langues,
+                            à la linguistique et aux technologies
+                            du langage.
+                        </p>
+                        <br>
+                        <p>
+                            Sur ce site, je partage mes projets,
+                            mes apprentissages et mes découvertes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interests -->
+    <section class="section" id="interests">
+        <div class="container">
+            <h3 class="title section-title has-text-centered">
+                Mes intérêts
+            </h3>
+
+            <div class="columns">
+
+                <div class="column">
+                    <div class="card soft-card">
+                        <div class="card-content has-text-centered">
+                            <p class="title is-4">🌍 Langues</p>
+                            <p>
+                                Français, néerlandais,
+                                coréen et anglais.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column">
+                    <div class="card soft-card">
+                        <div class="card-content has-text-centered">
+                            <p class="title is-4">💻 Informatique</p>
+                            <p>
+                                Python, NLP, intelligence
+                                artificielle et données.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column">
+                    <div class="card soft-card">
+                        <div class="card-content has-text-centered">
+                            <p class="title is-4">📚 Culture</p>
+                            <p>
+                                Lecture, voyages,
+                                cinéma et musique.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+        <div class="container has-text-centered">
+            <h3 class="title section-title">Contact</h3>
+            <p>N'hésitez pas à me contacter !</p>
+            <br>
+            <a href="mailto:example@email.com"
+               class="button is-success is-rounded">
+                Me contacter
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="content has-text-centered">
+            <p>
+                © 2026
+            </p>
+        </div>
+    </footer>
 
 </body>
 
